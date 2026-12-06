@@ -1,0 +1,658 @@
+{
+ "colors": [
+  {
+   "en": "red",
+   "hi": "लाल",
+   "hex": "#E53935"
+  },
+  {
+   "en": "blue",
+   "hi": "नीला",
+   "hex": "#1E88E5"
+  },
+  {
+   "en": "yellow",
+   "hi": "पीला",
+   "hex": "#FDD835"
+  },
+  {
+   "en": "green",
+   "hi": "हरा",
+   "hex": "#43A047"
+  },
+  {
+   "en": "orange",
+   "hi": "नारंगी",
+   "hex": "#FB8C00"
+  },
+  {
+   "en": "pink",
+   "hi": "गुलाबी",
+   "hex": "#EC407A"
+  },
+  {
+   "en": "purple",
+   "hi": "बैंगनी",
+   "hex": "#8E24AA"
+  },
+  {
+   "en": "black",
+   "hi": "काला",
+   "hex": "#212121"
+  },
+  {
+   "en": "white",
+   "hi": "सफ़ेद",
+   "hex": "#FAFAFA"
+  },
+  {
+   "en": "brown",
+   "hi": "भूरा",
+   "hex": "#6D4C41"
+  }
+ ],
+ "fruits": [
+  {
+   "en": "apple",
+   "hi": "सेब",
+   "emoji": "🍎"
+  },
+  {
+   "en": "banana",
+   "hi": "केला",
+   "emoji": "🍌"
+  },
+  {
+   "en": "mango",
+   "hi": "आम",
+   "emoji": "🥭"
+  },
+  {
+   "en": "grapes",
+   "hi": "अंगूर",
+   "emoji": "🍇"
+  },
+  {
+   "en": "orange",
+   "hi": "संतरा",
+   "emoji": "🍊"
+  },
+  {
+   "en": "watermelon",
+   "hi": "तरबूज़",
+   "emoji": "🍉"
+  },
+  {
+   "en": "pineapple",
+   "hi": "अनानास",
+   "emoji": "🍍"
+  },
+  {
+   "en": "strawberry",
+   "hi": "स्ट्रॉबेरी",
+   "emoji": "🍓"
+  },
+  {
+   "en": "cherry",
+   "hi": "चेरी",
+   "emoji": "🍒"
+  },
+  {
+   "en": "pear",
+   "hi": "नाशपाती",
+   "emoji": "🍐"
+  }
+ ],
+ "vegetables": [
+  {
+   "en": "potato",
+   "hi": "आलू",
+   "emoji": "🥔"
+  },
+  {
+   "en": "tomato",
+   "hi": "टमाटर",
+   "emoji": "🍅"
+  },
+  {
+   "en": "carrot",
+   "hi": "गाजर",
+   "emoji": "🥕"
+  },
+  {
+   "en": "onion",
+   "hi": "प्याज़",
+   "emoji": "🧅"
+  },
+  {
+   "en": "brinjal",
+   "hi": "बैंगन",
+   "emoji": "🍆"
+  },
+  {
+   "en": "corn",
+   "hi": "भुट्टा",
+   "emoji": "🌽"
+  },
+  {
+   "en": "chilli",
+   "hi": "मिर्च",
+   "emoji": "🌶️"
+  },
+  {
+   "en": "cucumber",
+   "hi": "खीरा",
+   "emoji": "🥒"
+  },
+  {
+   "en": "peas",
+   "hi": "मटर",
+   "emoji": "🫛"
+  },
+  {
+   "en": "garlic",
+   "hi": "लहसुन",
+   "emoji": "🧄"
+  }
+ ],
+ "domestic_animals": [
+  {
+   "en": "cow",
+   "hi": "गाय",
+   "emoji": "🐄",
+   "sound_en": "moo moo",
+   "sound_hi": "बाँ बाँ"
+  },
+  {
+   "en": "dog",
+   "hi": "कुत्ता",
+   "emoji": "🐕",
+   "sound_en": "bow wow",
+   "sound_hi": "भौं भौं"
+  },
+  {
+   "en": "cat",
+   "hi": "बिल्ली",
+   "emoji": "🐈",
+   "sound_en": "meow meow",
+   "sound_hi": "म्याऊँ म्याऊँ"
+  },
+  {
+   "en": "goat",
+   "hi": "बकरी",
+   "emoji": "🐐",
+   "sound_en": "maa maa",
+   "sound_hi": "में में"
+  },
+  {
+   "en": "horse",
+   "hi": "घोड़ा",
+   "emoji": "🐎",
+   "sound_en": "neigh",
+   "sound_hi": "हिनहिन"
+  },
+  {
+   "en": "sheep",
+   "hi": "भेड़",
+   "emoji": "🐑",
+   "sound_en": "baa baa",
+   "sound_hi": "बें बें"
+  },
+  {
+   "en": "donkey",
+   "hi": "गधा",
+   "emoji": "🫏",
+   "sound_en": "hee haw",
+   "sound_hi": "ढेंचू ढेंचू"
+  },
+  {
+   "en": "pig",
+   "hi": "सूअर",
+   "emoji": "🐖",
+   "sound_en": "oink oink",
+   "sound_hi": "ओइंक"
+  }
+ ],
+ "wild_animals": [
+  {
+   "en": "lion",
+   "hi": "शेर",
+   "emoji": "🦁",
+   "sound_en": "roar",
+   "sound_hi": "दहाड़"
+  },
+  {
+   "en": "tiger",
+   "hi": "बाघ",
+   "emoji": "🐅",
+   "sound_en": "roar",
+   "sound_hi": "गुर्र"
+  },
+  {
+   "en": "elephant",
+   "hi": "हाथी",
+   "emoji": "🐘",
+   "sound_en": "trumpet",
+   "sound_hi": "चिंघाड़"
+  },
+  {
+   "en": "monkey",
+   "hi": "बंदर",
+   "emoji": "🐒",
+   "sound_en": "ooh ooh aah aah",
+   "sound_hi": "हू हू"
+  },
+  {
+   "en": "bear",
+   "hi": "भालू",
+   "emoji": "🐻",
+   "sound_en": "grr",
+   "sound_hi": "गुर्र"
+  },
+  {
+   "en": "deer",
+   "hi": "हिरण",
+   "emoji": "🦌"
+  },
+  {
+   "en": "giraffe",
+   "hi": "जिराफ़",
+   "emoji": "🦒"
+  },
+  {
+   "en": "zebra",
+   "hi": "ज़ेबरा",
+   "emoji": "🦓"
+  },
+  {
+   "en": "fox",
+   "hi": "लोमड़ी",
+   "emoji": "🦊"
+  },
+  {
+   "en": "rhino",
+   "hi": "गैंडा",
+   "emoji": "🦏"
+  }
+ ],
+ "water_animals": [
+  {
+   "en": "fish",
+   "hi": "मछली",
+   "emoji": "🐟"
+  },
+  {
+   "en": "whale",
+   "hi": "व्हेल",
+   "emoji": "🐳"
+  },
+  {
+   "en": "dolphin",
+   "hi": "डॉल्फ़िन",
+   "emoji": "🐬"
+  },
+  {
+   "en": "octopus",
+   "hi": "ऑक्टोपस",
+   "emoji": "🐙"
+  },
+  {
+   "en": "crab",
+   "hi": "केकड़ा",
+   "emoji": "🦀"
+  },
+  {
+   "en": "turtle",
+   "hi": "कछुआ",
+   "emoji": "🐢"
+  },
+  {
+   "en": "frog",
+   "hi": "मेंढक",
+   "emoji": "🐸",
+   "sound_en": "croak croak",
+   "sound_hi": "टर्र टर्र"
+  },
+  {
+   "en": "shark",
+   "hi": "शार्क",
+   "emoji": "🦈"
+  }
+ ],
+ "birds": [
+  {
+   "en": "parrot",
+   "hi": "तोता",
+   "emoji": "🦜",
+   "sound_en": "mithu mithu",
+   "sound_hi": "मिट्ठू मिट्ठू"
+  },
+  {
+   "en": "peacock",
+   "hi": "मोर",
+   "emoji": "🦚",
+   "sound_en": "may-awe",
+   "sound_hi": "पीहू पीहू"
+  },
+  {
+   "en": "hen",
+   "hi": "मुर्गी",
+   "emoji": "🐔",
+   "sound_en": "cluck cluck",
+   "sound_hi": "कुट कुट"
+  },
+  {
+   "en": "duck",
+   "hi": "बतख",
+   "emoji": "🦆",
+   "sound_en": "quack quack",
+   "sound_hi": "क्वैक क्वैक"
+  },
+  {
+   "en": "owl",
+   "hi": "उल्लू",
+   "emoji": "🦉",
+   "sound_en": "hoot hoot",
+   "sound_hi": "हू हू"
+  },
+  {
+   "en": "eagle",
+   "hi": "बाज़",
+   "emoji": "🦅"
+  },
+  {
+   "en": "rooster",
+   "hi": "मुर्गा",
+   "emoji": "🐓",
+   "sound_en": "cock-a-doodle-doo",
+   "sound_hi": "कुकड़ूँ कूँ"
+  },
+  {
+   "en": "dove",
+   "hi": "कबूतर",
+   "emoji": "🕊️",
+   "sound_en": "coo coo",
+   "sound_hi": "गुटर गूँ"
+  }
+ ],
+ "body_parts": [
+  {
+   "en": "eye",
+   "hi": "आँख",
+   "emoji": "👁️"
+  },
+  {
+   "en": "ear",
+   "hi": "कान",
+   "emoji": "👂"
+  },
+  {
+   "en": "nose",
+   "hi": "नाक",
+   "emoji": "👃"
+  },
+  {
+   "en": "mouth",
+   "hi": "मुँह",
+   "emoji": "👄"
+  },
+  {
+   "en": "hand",
+   "hi": "हाथ",
+   "emoji": "✋"
+  },
+  {
+   "en": "foot",
+   "hi": "पैर",
+   "emoji": "🦶"
+  },
+  {
+   "en": "tooth",
+   "hi": "दाँत",
+   "emoji": "🦷"
+  },
+  {
+   "en": "leg",
+   "hi": "टाँग",
+   "emoji": "🦵"
+  },
+  {
+   "en": "tongue",
+   "hi": "जीभ",
+   "emoji": "👅"
+  },
+  {
+   "en": "brain",
+   "hi": "दिमाग",
+   "emoji": "🧠"
+  }
+ ],
+ "family": [
+  {
+   "en": "father",
+   "hi": "पापा",
+   "emoji": "👨"
+  },
+  {
+   "en": "mother",
+   "hi": "मम्मी",
+   "emoji": "👩"
+  },
+  {
+   "en": "baby",
+   "hi": "बच्चा",
+   "emoji": "👶"
+  },
+  {
+   "en": "grandfather",
+   "hi": "दादाजी",
+   "emoji": "👴"
+  },
+  {
+   "en": "grandmother",
+   "hi": "दादीजी",
+   "emoji": "👵"
+  },
+  {
+   "en": "brother",
+   "hi": "भाई",
+   "emoji": "👦"
+  },
+  {
+   "en": "sister",
+   "hi": "बहन",
+   "emoji": "👧"
+  },
+  {
+   "en": "family",
+   "hi": "परिवार",
+   "emoji": "👨‍👩‍👧‍👦"
+  }
+ ],
+ "vehicles": [
+  {
+   "en": "car",
+   "hi": "कार",
+   "emoji": "🚗",
+   "sound_en": "pom pom",
+   "sound_hi": "पों पों"
+  },
+  {
+   "en": "bus",
+   "hi": "बस",
+   "emoji": "🚌"
+  },
+  {
+   "en": "train",
+   "hi": "रेलगाड़ी",
+   "emoji": "🚆",
+   "sound_en": "chhuk chhuk",
+   "sound_hi": "छुक छुक"
+  },
+  {
+   "en": "aeroplane",
+   "hi": "हवाई जहाज़",
+   "emoji": "✈️"
+  },
+  {
+   "en": "ship",
+   "hi": "पानी का जहाज़",
+   "emoji": "🚢"
+  },
+  {
+   "en": "bicycle",
+   "hi": "साइकिल",
+   "emoji": "🚲",
+   "sound_en": "tring tring",
+   "sound_hi": "ट्रिंग ट्रिंग"
+  },
+  {
+   "en": "auto rickshaw",
+   "hi": "ऑटो रिक्शा",
+   "emoji": "🛺"
+  },
+  {
+   "en": "tractor",
+   "hi": "ट्रैक्टर",
+   "emoji": "🚜"
+  },
+  {
+   "en": "ambulance",
+   "hi": "एम्बुलेंस",
+   "emoji": "🚑"
+  },
+  {
+   "en": "fire engine",
+   "hi": "दमकल",
+   "emoji": "🚒"
+  }
+ ],
+ "seasons": [
+  {
+   "en": "summer",
+   "hi": "गर्मी",
+   "emoji": "☀️"
+  },
+  {
+   "en": "rainy season",
+   "hi": "बरसात",
+   "emoji": "🌧️"
+  },
+  {
+   "en": "winter",
+   "hi": "सर्दी",
+   "emoji": "❄️"
+  },
+  {
+   "en": "spring",
+   "hi": "बसंत",
+   "emoji": "🌸"
+  }
+ ],
+ "helpers": [
+  {
+   "en": "doctor",
+   "hi": "डॉक्टर",
+   "emoji": "🧑‍⚕️"
+  },
+  {
+   "en": "police",
+   "hi": "पुलिस",
+   "emoji": "👮"
+  },
+  {
+   "en": "farmer",
+   "hi": "किसान",
+   "emoji": "🧑‍🌾"
+  },
+  {
+   "en": "teacher",
+   "hi": "शिक्षक",
+   "emoji": "🧑‍🏫"
+  },
+  {
+   "en": "cook",
+   "hi": "रसोइया",
+   "emoji": "🧑‍🍳"
+  },
+  {
+   "en": "firefighter",
+   "hi": "फायरमैन",
+   "emoji": "🧑‍🚒"
+  },
+  {
+   "en": "postman",
+   "hi": "डाकिया",
+   "emoji": "📮"
+  },
+  {
+   "en": "pilot",
+   "hi": "पायलट",
+   "emoji": "🧑‍✈️"
+  },
+  {
+   "en": "mechanic",
+   "hi": "मिस्त्री",
+   "emoji": "🧑‍🔧"
+  }
+ ],
+ "habits": [
+  {
+   "en": "brush your teeth",
+   "hi": "दाँत साफ़ करो",
+   "emoji": "🪥"
+  },
+  {
+   "en": "wash your hands",
+   "hi": "हाथ धोओ",
+   "emoji": "🧼"
+  },
+  {
+   "en": "use the dustbin",
+   "hi": "कूड़ा डस्टबिन में डालो",
+   "emoji": "🗑️"
+  },
+  {
+   "en": "take a bath",
+   "hi": "रोज़ नहाओ",
+   "emoji": "🛁"
+  },
+  {
+   "en": "drink water",
+   "hi": "पानी पियो",
+   "emoji": "💧"
+  },
+  {
+   "en": "sleep on time",
+   "hi": "समय पर सो जाओ",
+   "emoji": "😴"
+  },
+  {
+   "en": "eat fruits",
+   "hi": "फल खाओ",
+   "emoji": "🍎"
+  },
+  {
+   "en": "say thank you",
+   "hi": "धन्यवाद बोलो",
+   "emoji": "🙏"
+  }
+ ],
+ "traffic": [
+  {
+   "id": "red",
+   "en": "Red light means stop",
+   "hi": "लाल बत्ती मतलब रुको"
+  },
+  {
+   "id": "yellow",
+   "en": "Yellow light means get ready",
+   "hi": "पीली बत्ती मतलब तैयार रहो"
+  },
+  {
+   "id": "green",
+   "en": "Green light means go",
+   "hi": "हरी बत्ती मतलब चलो"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+[
+ {
+  "upper": "A",
+  "lower": "a",
+  "word": "Apple",
+  "emoji": "🍎",
+  "sound": "ah"
+ },
+ {
+  "upper": "B",
+  "lower": "b",
+  "word": "Ball",
+  "emoji": "⚽",
+  "sound": "buh"
+ },
+ {
+  "upper": "C",
+  "lower": "c",
+  "word": "Cat",
+  "emoji": "🐱",
+  "sound": "kuh"
+ },
+ {
+  "upper": "D",
+  "lower": "d",
+  "word": "Dog",
+  "emoji": "🐶",
+  "sound": "duh"
+ },
+ {
+  "upper": "E",
+  "lower": "e",
+  "word": "Elephant",
+  "emoji": "🐘",
+  "sound": "eh"
+ },
+ {
+  "upper": "F",
+  "lower": "f",
+  "word": "Fish",
+  "emoji": "🐟",
+  "sound": "fff"
+ },
+ {
+  "upper": "G",
+  "lower": "g",
+  "word": "Goat",
+  "emoji": "🐐",
+  "sound": "guh"
+ },
+ {
+  "upper": "H",
+  "lower": "h",
+  "word": "Hat",
+  "emoji": "🎩",
+  "sound": "huh"
+ },
+ {
+  "upper": "I",
+  "lower": "i",
+  "word": "Ice cream",
+  "emoji": "🍦",
+  "sound": "ih"
+ },
+ {
+  "upper": "J",
+  "lower": "j",
+  "word": "Juice",
+  "emoji": "🧃",
+  "sound": "juh"
+ },
+ {
+  "upper": "K",
+  "lower": "k",
+  "word": "Kite",
+  "emoji": "🪁",
+  "sound": "kuh"
+ },
+ {
+  "upper": "L",
+  "lower": "l",
+  "word": "Lion",
+  "emoji": "🦁",
+  "sound": "lll"
+ },
+ {
+  "upper": "M",
+  "lower": "m",
+  "word": "Mango",
+  "emoji": "🥭",
+  "sound": "mmm"
+ },
+ {
+  "upper": "N",
+  "lower": "n",
+  "word": "Nose",
+  "emoji": "👃",
+  "sound": "nnn"
+ },
+ {
+  "upper": "O",
+  "lower": "o",
+  "word": "Orange",
+  "emoji": "🍊",
+  "sound": "aw"
+ },
+ {
+  "upper": "P",
+  "lower": "p",
+  "word": "Parrot",
+  "emoji": "🦜",
+  "sound": "puh"
+ },
+ {
+  "upper": "Q",
+  "lower": "q",
+  "word": "Queen",
+  "emoji": "👸",
+  "sound": "kwuh"
+ },
+ {
+  "upper": "R",
+  "lower": "r",
+  "word": "Rabbit",
+  "emoji": "🐰",
+  "sound": "rrr"
+ },
+ {
+  "upper": "S",
+  "lower": "s",
+  "word": "Sun",
+  "emoji": "☀️",
+  "sound": "sss"
+ },
+ {
+  "upper": "T",
+  "lower": "t",
+  "word": "Tiger",
+  "emoji": "🐯",
+  "sound": "tuh"
+ },
+ {
+  "upper": "U",
+  "lower": "u",
+  "word": "Umbrella",
+  "emoji": "☂️",
+  "sound": "uh"
+ },
+ {
+  "upper": "V",
+  "lower": "v",
+  "word": "Van",
+  "emoji": "🚐",
+  "sound": "vvv"
+ },
+ {
+  "upper": "W",
+  "lower": "w",
+  "word": "Watch",
+  "emoji": "⌚",
+  "sound": "wuh"
+ },
+ {
+  "upper": "X",
+  "lower": "x",
+  "word": "Xylophone",
+  "emoji": "🎹",
+  "sound": "ks"
+ },
+ {
+  "upper": "Y",
+  "lower": "y",
+  "word": "Yo-yo",
+  "emoji": "🪀",
+  "sound": "yuh"
+ },
+ {
+  "upper": "Z",
+  "lower": "z",
+  "word": "Zebra",
+  "emoji": "🦓",
+  "sound": "zzz"
+ }
+]

@@ -1,0 +1,294 @@
+{
+ "sight": [
+  "is",
+  "it",
+  "in",
+  "on",
+  "at",
+  "up",
+  "me",
+  "we",
+  "go",
+  "no",
+  "so",
+  "to",
+  "am",
+  "an",
+  "he",
+  "my",
+  "by",
+  "do",
+  "be",
+  "of"
+ ],
+ "cvc": [
+  {
+   "word": "cat",
+   "emoji": "🐱"
+  },
+  {
+   "word": "bat",
+   "emoji": "🦇"
+  },
+  {
+   "word": "rat",
+   "emoji": "🐀"
+  },
+  {
+   "word": "hat",
+   "emoji": "🎩"
+  },
+  {
+   "word": "van",
+   "emoji": "🚐"
+  },
+  {
+   "word": "fan",
+   "emoji": "🪭"
+  },
+  {
+   "word": "man",
+   "emoji": "👨"
+  },
+  {
+   "word": "can",
+   "emoji": "🥫"
+  },
+  {
+   "word": "pen",
+   "emoji": "🖊️"
+  },
+  {
+   "word": "hen",
+   "emoji": "🐔"
+  },
+  {
+   "word": "ten",
+   "emoji": "🔟"
+  },
+  {
+   "word": "bed",
+   "emoji": "🛏️"
+  },
+  {
+   "word": "red",
+   "emoji": "🔴"
+  },
+  {
+   "word": "pig",
+   "emoji": "🐷"
+  },
+  {
+   "word": "lip",
+   "emoji": "👄"
+  },
+  {
+   "word": "pin",
+   "emoji": "📌"
+  },
+  {
+   "word": "bin",
+   "emoji": "🗑️"
+  },
+  {
+   "word": "dog",
+   "emoji": "🐶"
+  },
+  {
+   "word": "log",
+   "emoji": "🪵"
+  },
+  {
+   "word": "box",
+   "emoji": "📦"
+  },
+  {
+   "word": "fox",
+   "emoji": "🦊"
+  },
+  {
+   "word": "sun",
+   "emoji": "☀️"
+  },
+  {
+   "word": "bus",
+   "emoji": "🚌"
+  },
+  {
+   "word": "cup",
+   "emoji": "🥤"
+  },
+  {
+   "word": "bug",
+   "emoji": "🐛"
+  },
+  {
+   "word": "mug",
+   "emoji": "☕"
+  },
+  {
+   "word": "nut",
+   "emoji": "🥜"
+  },
+  {
+   "word": "web",
+   "emoji": "🕸️"
+  },
+  {
+   "word": "jam",
+   "emoji": "🍯"
+  },
+  {
+   "word": "map",
+   "emoji": "🗺️"
+  }
+ ],
+ "four": [
+  {
+   "word": "fish",
+   "emoji": "🐟"
+  },
+  {
+   "word": "frog",
+   "emoji": "🐸"
+  },
+  {
+   "word": "duck",
+   "emoji": "🦆"
+  },
+  {
+   "word": "ship",
+   "emoji": "🚢"
+  },
+  {
+   "word": "star",
+   "emoji": "⭐"
+  },
+  {
+   "word": "tree",
+   "emoji": "🌳"
+  },
+  {
+   "word": "cake",
+   "emoji": "🎂"
+  },
+  {
+   "word": "kite",
+   "emoji": "🪁"
+  },
+  {
+   "word": "bell",
+   "emoji": "🔔"
+  },
+  {
+   "word": "drum",
+   "emoji": "🥁"
+  },
+  {
+   "word": "milk",
+   "emoji": "🥛"
+  },
+  {
+   "word": "ball",
+   "emoji": "⚽"
+  },
+  {
+   "word": "book",
+   "emoji": "📖"
+  },
+  {
+   "word": "lamp",
+   "emoji": "🪔"
+  },
+  {
+   "word": "hand",
+   "emoji": "✋"
+  },
+  {
+   "word": "moon",
+   "emoji": "🌙"
+  },
+  {
+   "word": "rose",
+   "emoji": "🌹"
+  },
+  {
+   "word": "bird",
+   "emoji": "🐦"
+  },
+  {
+   "word": "boat",
+   "emoji": "⛵"
+  },
+  {
+   "word": "shoe",
+   "emoji": "👟"
+  }
+ ],
+ "sentences": [
+  {
+   "text": "The cat is on the mat.",
+   "emoji": "🐱"
+  },
+  {
+   "text": "The sun is hot.",
+   "emoji": "☀️"
+  },
+  {
+   "text": "I see a red ball.",
+   "emoji": "🔴"
+  },
+  {
+   "text": "The dog can run.",
+   "emoji": "🐶"
+  },
+  {
+   "text": "A fish can swim.",
+   "emoji": "🐟"
+  },
+  {
+   "text": "The bird can fly.",
+   "emoji": "🐦"
+  },
+  {
+   "text": "I have a big cake.",
+   "emoji": "🎂"
+  },
+  {
+   "text": "The bus is yellow.",
+   "emoji": "🚌"
+  },
+  {
+   "text": "I like to eat mango.",
+   "emoji": "🥭"
+  },
+  {
+   "text": "The moon is in the sky.",
+   "emoji": "🌙"
+  },
+  {
+   "text": "I can see a star.",
+   "emoji": "⭐"
+  },
+  {
+   "text": "The frog can jump.",
+   "emoji": "🐸"
+  },
+  {
+   "text": "Mom gives me milk.",
+   "emoji": "🥛"
+  },
+  {
+   "text": "The tree is green.",
+   "emoji": "🌳"
+  },
+  {
+   "text": "I read a book.",
+   "emoji": "📖"
+  },
+  {
+   "text": "The duck is in the pond.",
+   "emoji": "🦆"
+  }
+ ]
+}
